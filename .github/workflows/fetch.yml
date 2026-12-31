@@ -1,0 +1,33 @@
+name: Zber článkov
+
+on:
+  schedule:
+    # každé 3 hodiny (čas je v UTC), minúta 17 kvôli menšej vyťaženosti GitHubu
+    - cron: "17 */3 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests feedparser
+      - run: python fetch.py
+      - name: Uložiť výsledok
+        run: |
+          git config user.name "citacka-bot"
+          git config user.email "citacka-bot@users.noreply.github.com"
+          git add data state
+          git diff --cached --quiet || git commit -m "Zber článkov $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push

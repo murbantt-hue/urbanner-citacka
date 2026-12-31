@@ -1,0 +1,1170 @@
+[
+ {
+  "id": "adweek-com",
+  "name": "Adweek",
+  "url": "https://www.adweek.com/",
+  "feed": "https://www.adweek.com/feed/",
+  "folder": "Brand",
+  "active": true
+ },
+ {
+  "id": "campaignlive-co-uk",
+  "name": "Campaign",
+  "url": "https://www.campaignlive.co.uk/",
+  "feed": "",
+  "folder": "Brand",
+  "active": true
+ },
+ {
+  "id": "effie-sk",
+  "name": "Effie Slovensko",
+  "url": "https://www.effie.sk/",
+  "feed": "",
+  "folder": "Brand",
+  "active": true
+ },
+ {
+  "id": "effie-org",
+  "name": "Effie Worldwide",
+  "url": "https://www.effie.org/",
+  "feed": "",
+  "folder": "Brand",
+  "active": true
+ },
+ {
+  "id": "effie-cz",
+  "name": "Effie ČR",
+  "url": "https://www.effie.cz/",
+  "feed": "",
+  "folder": "Brand",
+  "active": true
+ },
+ {
+  "id": "levosphere-com",
+  "name": "LEVOSPHERE",
+  "url": "https://www.levosphere.com/",
+  "feed": "",
+  "folder": "Brand",
+  "active": true
+ },
+ {
+  "id": "mam-cz",
+  "name": "Marketing & Media",
+  "url": "https://mam.cz/",
+  "feed": "https://mam.cz/feed/",
+  "folder": "Brand",
+  "active": true
+ },
+ {
+  "id": "mediaguru-cz",
+  "name": "MediaGuru",
+  "url": "https://www.mediaguru.cz/marketing",
+  "feed": "",
+  "folder": "Brand",
+  "active": true
+ },
+ {
+  "id": "thedrum-com",
+  "name": "The Drum",
+  "url": "https://www.thedrum.com/",
+  "feed": "",
+  "folder": "Brand",
+  "active": true
+ },
+ {
+  "id": "contentmarketinginstitute-com",
+  "name": "Content Marketing Institute",
+  "url": "https://contentmarketinginstitute.com/",
+  "feed": "",
+  "folder": "Digital marketing",
+  "active": true
+ },
+ {
+  "id": "convinceandconvert-com",
+  "name": "Convince & Convert",
+  "url": "https://www.convinceandconvert.com/",
+  "feed": "",
+  "folder": "Digital marketing",
+  "active": true
+ },
+ {
+  "id": "copyblogger-com",
+  "name": "Copyblogger",
+  "url": "https://copyblogger.com/",
+  "feed": "",
+  "folder": "Digital marketing",
+  "active": true
+ },
+ {
+  "id": "blog-hubspot-com-marketing",
+  "name": "HubSpot Marketing",
+  "url": "https://blog.hubspot.com/marketing",
+  "feed": "https://blog.hubspot.com/marketing/rss.xml",
+  "folder": "Digital marketing",
+  "active": true
+ },
+ {
+  "id": "martech-org",
+  "name": "MarTech (predtým Marketing Land)",
+  "url": "https://martech.org/",
+  "feed": "https://martech.org/feed/",
+  "folder": "Digital marketing",
+  "active": true
+ },
+ {
+  "id": "neilpatel-com-blog",
+  "name": "Neil Patel",
+  "url": "https://neilpatel.com/blog/",
+  "feed": "",
+  "folder": "Digital marketing",
+  "active": true
+ },
+ {
+  "id": "practicalecommerce-com",
+  "name": "Practical Ecommerce",
+  "url": "https://www.practicalecommerce.com/",
+  "feed": "",
+  "folder": "Digital marketing",
+  "active": true
+ },
+ {
+  "id": "seths-blog",
+  "name": "Seth Godin",
+  "url": "https://seths.blog/",
+  "feed": "https://seths.blog/feed/",
+  "folder": "Digital marketing",
+  "active": true
+ },
+ {
+  "id": "canneslions-com-news",
+  "name": "Cannes Lions",
+  "url": "https://www.canneslions.com/news",
+  "feed": "",
+  "folder": "Kreatíva",
+  "active": true
+ },
+ {
+  "id": "copyhackers-com",
+  "name": "Copyhackers",
+  "url": "https://copyhackers.com/",
+  "feed": "https://copyhackers.com/feed/",
+  "folder": "Kreatíva",
+  "active": true
+ },
+ {
+  "id": "dandad-org",
+  "name": "D&AD",
+  "url": "https://www.dandad.org/",
+  "feed": "",
+  "folder": "Kreatíva",
+  "active": true
+ },
+ {
+  "id": "foreplay-co-blog",
+  "name": "Foreplay",
+  "url": "https://www.foreplay.co/blog",
+  "feed": "",
+  "folder": "Kreatíva",
+  "active": true
+ },
+ {
+  "id": "marketingexamples-com",
+  "name": "Marketing Examples",
+  "url": "https://marketingexamples.com/",
+  "feed": "",
+  "folder": "Kreatíva",
+  "active": true
+ },
+ {
+  "id": "motionapp-com-blog",
+  "name": "Motion",
+  "url": "https://runneth.com/blog",
+  "feed": "",
+  "folder": "Kreatíva",
+  "active": true
+ },
+ {
+  "id": "adage-com",
+  "name": "Ad Age",
+  "url": "https://adage.com/",
+  "feed": "",
+  "folder": "Marketing blogy EN",
+  "active": true
+ },
+ {
+  "id": "adsoftheworld-com",
+  "name": "Ads of the World",
+  "url": "https://www.adsoftheworld.com/",
+  "feed": "",
+  "folder": "Marketing blogy EN",
+  "active": true
+ },
+ {
+  "id": "digiday-com-marketing",
+  "name": "Digiday",
+  "url": "https://digiday.com/marketing/",
+  "feed": "",
+  "folder": "Marketing blogy EN",
+  "active": true
+ },
+ {
+  "id": "emarketer-com-articles",
+  "name": "eMarketer",
+  "url": "https://www.emarketer.com/articles",
+  "feed": "",
+  "folder": "Marketing blogy EN",
+  "active": true
+ },
+ {
+  "id": "basta-digital",
+  "name": "Basta digital",
+  "url": "https://basta.digital/",
+  "feed": "",
+  "folder": "Marketing blogy SK",
+  "active": true
+ },
+ {
+  "id": "dase-sk",
+  "name": "DASE",
+  "url": "https://www.dase-analytics.com/blog/sk/",
+  "feed": "",
+  "folder": "Marketing blogy SK",
+  "active": true
+ },
+ {
+  "id": "elite-sk-blog",
+  "name": "Elite blog",
+  "url": "https://www.elite.sk/blog/",
+  "feed": "",
+  "folder": "Marketing blogy SK",
+  "active": true
+ },
+ {
+  "id": "lkmedia-cz-blog",
+  "name": "LK Media (CZ)",
+  "url": "https://lkmedia.cz/blog",
+  "feed": "",
+  "folder": "Marketing blogy SK",
+  "active": true
+ },
+ {
+  "id": "nydrle-cz-blog",
+  "name": "nydrle.",
+  "url": "https://www.nydrle.cz/blog/",
+  "feed": "",
+  "folder": "Marketing blogy SK",
+  "active": true
+ },
+ {
+  "id": "riesenia-com-blog",
+  "name": "RIESENIA",
+  "url": "https://www.riesenia.com/blog",
+  "feed": "",
+  "folder": "Marketing blogy SK",
+  "active": true
+ },
+ {
+  "id": "scrinteractive-sk-novinky-a-clanky",
+  "name": "SCR Interactive",
+  "url": "https://www.scrinteractive.sk/novinky-a-clanky/",
+  "feed": "",
+  "folder": "Marketing blogy SK",
+  "active": true
+ },
+ {
+  "id": "blog-triad-sk",
+  "name": "TRIAD",
+  "url": "https://blog.triad.sk/",
+  "feed": "",
+  "folder": "Marketing blogy SK",
+  "active": true
+ },
+ {
+  "id": "visibility-sk-blog",
+  "name": "Visibility (BE VISIBLE!)",
+  "url": "https://visibility.sk/blog/",
+  "feed": "",
+  "folder": "Marketing blogy SK",
+  "active": true
+ },
+ {
+  "id": "wavemakerglobal-com-sk",
+  "name": "Wavemaker Slovakia",
+  "url": "https://www.wavemakerglobal.com/sk/",
+  "feed": "",
+  "folder": "Marketing blogy SK",
+  "active": true
+ },
+ {
+  "id": "zlatyklinec-sk",
+  "name": "Zlatý klinec",
+  "url": "https://www.zlatyklinec.sk/",
+  "feed": "",
+  "folder": "Marketing blogy SK",
+  "active": true
+ },
+ {
+  "id": "ama-org",
+  "name": "American Marketing Association",
+  "url": "https://www.ama.org/",
+  "feed": "",
+  "folder": "Marketingová veda",
+  "active": true
+ },
+ {
+  "id": "amplified-co",
+  "name": "Amplified Intelligence",
+  "url": "https://www.amplified.co/",
+  "feed": "",
+  "folder": "Marketingová veda",
+  "active": true
+ },
+ {
+  "id": "bi-team-blogs",
+  "name": "Behavioural Insights Team",
+  "url": "https://www.bi.team/blogs/",
+  "feed": "",
+  "folder": "Marketingová veda",
+  "active": true
+ },
+ {
+  "id": "byronsharp-wordpress-com",
+  "name": "Byron Sharp",
+  "url": "https://byronsharp.wordpress.com/",
+  "feed": "",
+  "folder": "Marketingová veda",
+  "active": true
+ },
+ {
+  "id": "marketingscience-info",
+  "name": "Ehrenberg-Bass Institute",
+  "url": "https://marketingscience.info/news-and-insights",
+  "feed": "",
+  "folder": "Marketingová veda",
+  "active": true
+ },
+ {
+  "id": "ipa-co-uk",
+  "name": "IPA",
+  "url": "https://ipa.co.uk/news/",
+  "feed": "",
+  "folder": "Marketingová veda",
+  "active": true
+ },
+ {
+  "id": "journalofadvertisingresearch-com",
+  "name": "Journal of Advertising Research",
+  "url": "https://www.journalofadvertisingresearch.com/",
+  "feed": "",
+  "folder": "Marketingová veda",
+  "active": true
+ },
+ {
+  "id": "kantar-com-inspiration",
+  "name": "Kantar",
+  "url": "https://www.kantar.com/inspiration",
+  "feed": "",
+  "folder": "Marketingová veda",
+  "active": true
+ },
+ {
+  "id": "lumen-research-com",
+  "name": "Lumen Research",
+  "url": "https://lumen-research.com/",
+  "feed": "",
+  "folder": "Marketingová veda",
+  "active": true
+ },
+ {
+  "id": "msi-org",
+  "name": "Marketing Science Institute",
+  "url": "https://www.msi.org/",
+  "feed": "",
+  "folder": "Marketingová veda",
+  "active": true
+ },
+ {
+  "id": "system1group-com-blog",
+  "name": "System1",
+  "url": "https://system1group.com/blog",
+  "feed": "",
+  "folder": "Marketingová veda",
+  "active": true
+ },
+ {
+  "id": "thinkbox-tv",
+  "name": "Thinkbox",
+  "url": "https://www.thinkbox.tv/",
+  "feed": "",
+  "folder": "Marketingová veda",
+  "active": true
+ },
+ {
+  "id": "warc-com",
+  "name": "WARC",
+  "url": "https://www.warc.com/latest",
+  "feed": "",
+  "folder": "Marketingová veda",
+  "active": true
+ },
+ {
+  "id": "analyticpartners-com",
+  "name": "Analytic Partners",
+  "url": "https://analyticpartners.com/",
+  "feed": "",
+  "folder": "Marketingové stratégie",
+  "active": true
+ },
+ {
+  "id": "aprildunford-com",
+  "name": "April Dunford",
+  "url": "https://www.aprildunford.com/",
+  "feed": "",
+  "folder": "Marketingové stratégie",
+  "active": true
+ },
+ {
+  "id": "astroten-co-uk",
+  "name": "Astroten (Richard Shotton)",
+  "url": "https://www.astroten.co.uk/",
+  "feed": "",
+  "folder": "Marketingové stratégie",
+  "active": true
+ },
+ {
+  "id": "eatbigfish-com",
+  "name": "eatbigfish",
+  "url": "https://www.eatbigfish.com/",
+  "feed": "",
+  "folder": "Marketingové stratégie",
+  "active": true
+ },
+ {
+  "id": "ebiquity-com",
+  "name": "Ebiquity",
+  "url": "https://ebiquity.com/",
+  "feed": "",
+  "folder": "Marketingové stratégie",
+  "active": true
+ },
+ {
+  "id": "hbr-org-topic-subject-marketing",
+  "name": "HBR – Marketing",
+  "url": "https://hbr.org/topic/subject/marketing",
+  "feed": "",
+  "folder": "Marketingové stratégie",
+  "active": true
+ },
+ {
+  "id": "business-linkedin-com-marketing-solutions-b2b-institute",
+  "name": "LinkedIn B2B Institute",
+  "url": "https://business.linkedin.com/marketing-solutions/b2b-institute",
+  "feed": "",
+  "folder": "Marketingové stratégie",
+  "active": true
+ },
+ {
+  "id": "magicnumbers-co-uk",
+  "name": "Magic Numbers (Grace Kite)",
+  "url": "https://magicnumbers.co.uk/",
+  "feed": "",
+  "folder": "Marketingové stratégie",
+  "active": true
+ },
+ {
+  "id": "marketingweek-com",
+  "name": "Marketing Week",
+  "url": "https://www.marketingweek.com/",
+  "feed": "",
+  "folder": "Marketingové stratégie",
+  "active": true
+ },
+ {
+  "id": "mckinsey-com-capabilities-growth-marketing-and-sales-our-ins",
+  "name": "McKinsey Growth, Marketing & Sales",
+  "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights",
+  "feed": "",
+  "folder": "Marketingové stratégie",
+  "active": true
+ },
+ {
+  "id": "nielsen-com-insights",
+  "name": "Nielsen Insights",
+  "url": "https://www.nielsen.com/insights/",
+  "feed": "",
+  "folder": "Marketingové stratégie",
+  "active": true
+ },
+ {
+  "id": "strategie-cz",
+  "name": "Strategie.cz",
+  "url": "https://www.strategie.cz/",
+  "feed": "",
+  "folder": "Marketingové stratégie",
+  "active": true
+ },
+ {
+  "id": "strategie-hnonline-sk",
+  "name": "Stratégie",
+  "url": "https://strategie.hnonline.sk/",
+  "feed": "",
+  "folder": "Marketingové stratégie",
+  "active": true
+ },
+ {
+  "id": "bobhoffmanswebsite-com-blog",
+  "name": "The Ad Contrarian (Bob Hoffman)",
+  "url": "https://www.bobhoffmanswebsite.com/blog",
+  "feed": "",
+  "folder": "Marketingové stratégie",
+  "active": true
+ },
+ {
+  "id": "marketingsociety-com",
+  "name": "The Marketing Society",
+  "url": "https://www.marketingsociety.com/",
+  "feed": "",
+  "folder": "Marketingové stratégie",
+  "active": true
+ },
+ {
+  "id": "thetomroach-com",
+  "name": "Tom Roach",
+  "url": "https://thetomroach.com/",
+  "feed": "https://thetomroach.com/feed/",
+  "folder": "Marketingové stratégie",
+  "active": true
+ },
+ {
+  "id": "gotracksuit-com",
+  "name": "Tracksuit",
+  "url": "https://www.gotracksuit.com/",
+  "feed": "",
+  "folder": "Marketingové stratégie",
+  "active": true
+ },
+ {
+  "id": "wynter-com-post",
+  "name": "Wynter (Peep Laja)",
+  "url": "https://wynter.com/post",
+  "feed": "",
+  "folder": "Marketingové stratégie",
+  "active": true
+ },
+ {
+  "id": "analyticsmania-com-blog",
+  "name": "Analytics Mania",
+  "url": "https://www.analyticsmania.com/blog/",
+  "feed": "",
+  "folder": "Meranie",
+  "active": true
+ },
+ {
+  "id": "github-com-google-meridian-releases",
+  "name": "Google Meridian (GitHub)",
+  "url": "https://github.com/google/meridian/releases",
+  "feed": "",
+  "folder": "Meranie",
+  "active": true
+ },
+ {
+  "id": "haus-io-blog",
+  "name": "Haus",
+  "url": "https://haus.io/blog",
+  "feed": "",
+  "folder": "Meranie",
+  "active": true
+ },
+ {
+  "id": "github-com-facebookexperimental-robyn-releases",
+  "name": "Meta Robyn (GitHub)",
+  "url": "https://github.com/facebookexperimental/Robyn/releases",
+  "feed": "",
+  "folder": "Meranie",
+  "active": true
+ },
+ {
+  "id": "getrecast-com-blog",
+  "name": "Recast",
+  "url": "https://getrecast.com/blog/",
+  "feed": "",
+  "folder": "Meranie",
+  "active": true
+ },
+ {
+  "id": "simoahava-com",
+  "name": "Simo Ahava",
+  "url": "https://www.simoahava.com/",
+  "feed": "https://www.simoahava.com/index.xml",
+  "folder": "Meranie",
+  "active": true
+ },
+ {
+  "id": "applovin-com-blog",
+  "name": "AppLovin Axon",
+  "url": "https://www.applovin.com/blog/",
+  "feed": "",
+  "folder": "PPC",
+  "active": true
+ },
+ {
+  "id": "boosters-sk-blog",
+  "name": "Boosters.sk",
+  "url": "https://boosters.sk/blog/",
+  "feed": "",
+  "folder": "PPC",
+  "active": true
+ },
+ {
+  "id": "commonthreadco-com-blogs-coachs-corner",
+  "name": "Common Thread Collective",
+  "url": "https://commonthreadco.com/blogs/coachs-corner",
+  "feed": "",
+  "folder": "PPC",
+  "active": true
+ },
+ {
+  "id": "ecommercebridge-sk",
+  "name": "Ecommerce Bridge",
+  "url": "https://www.ecommercebridge.sk/",
+  "feed": "",
+  "folder": "PPC",
+  "active": true
+ },
+ {
+  "id": "foxwelldigital-com-blog",
+  "name": "Foxwell Digital (Andrew Foxwell)",
+  "url": "https://www.foxwelldigital.com/blog",
+  "feed": "",
+  "folder": "PPC",
+  "active": true
+ },
+ {
+  "id": "blog-google-products-ads-commerce",
+  "name": "Google Ads & Commerce blog",
+  "url": "https://blog.google/products/ads-commerce/",
+  "feed": "https://blog.google/products/ads-commerce/rss/",
+  "folder": "PPC",
+  "active": true
+ },
+ {
+  "id": "buttondown-com-brandonmangan-archive",
+  "name": "Google Ads changes (Brandon Mangan)",
+  "url": "https://buttondown.com/brandonmangan/archive/",
+  "feed": "",
+  "folder": "PPC",
+  "active": true
+ },
+ {
+  "id": "support-google-com-google-ads-announcements",
+  "name": "Google Ads Help – oznámenia",
+  "url": "https://support.google.com/google-ads/announcements",
+  "feed": "",
+  "folder": "PPC",
+  "active": true
+ },
+ {
+  "id": "hanakobzova-cz",
+  "name": "Hana Kobzová",
+  "url": "https://hanakobzova.cz/",
+  "feed": "https://hanakobzova.cz/feed/",
+  "folder": "PPC",
+  "active": true
+ },
+ {
+  "id": "jonloomer-com",
+  "name": "Jon Loomer",
+  "url": "https://www.jonloomer.com/",
+  "feed": "https://www.jonloomer.com/feed/",
+  "folder": "PPC",
+  "active": true
+ },
+ {
+  "id": "support-google-com-merchants-announcements",
+  "name": "Merchant Center – oznámenia",
+  "url": "https://support.google.com/merchants/announcements",
+  "feed": "",
+  "folder": "PPC",
+  "active": true
+ },
+ {
+  "id": "facebook-com-business-news",
+  "name": "Meta for Business",
+  "url": "https://www.facebook.com/business/news",
+  "feed": "",
+  "folder": "PPC",
+  "active": true
+ },
+ {
+  "id": "about-ads-microsoft-com-en-blog",
+  "name": "Microsoft Advertising",
+  "url": "https://about.ads.microsoft.com/en/blog",
+  "feed": "",
+  "folder": "PPC",
+  "active": true
+ },
+ {
+  "id": "optmyzr-com-blog",
+  "name": "Optmyzr blog",
+  "url": "https://www.optmyzr.com/blog/",
+  "feed": "",
+  "folder": "PPC",
+  "active": true
+ },
+ {
+  "id": "business-pinterest-com-blog",
+  "name": "Pinterest Business",
+  "url": "https://business.pinterest.com/blog/",
+  "feed": "",
+  "folder": "PPC",
+  "active": true
+ },
+ {
+  "id": "ppchero-com",
+  "name": "PPC Hero",
+  "url": "https://www.ppchero.com/",
+  "feed": "https://www.ppchero.com/feed/",
+  "folder": "PPC",
+  "active": true
+ },
+ {
+  "id": "ppc-land",
+  "name": "PPC Land",
+  "url": "https://ppc.land/",
+  "feed": "https://ppc.land/rss/",
+  "folder": "PPC",
+  "active": true
+ },
+ {
+  "id": "ppc-live",
+  "name": "PPC Live",
+  "url": "https://www.ppc.live/",
+  "feed": "",
+  "folder": "PPC",
+  "active": true
+ },
+ {
+  "id": "ppcnewsfeed-com",
+  "name": "PPC News Feed (Hana Kobzová)",
+  "url": "https://ppcnewsfeed.com/",
+  "feed": "https://ppcnewsfeed.com/feed/",
+  "folder": "PPC",
+  "active": true
+ },
+ {
+  "id": "savvyrevenue-com-blog",
+  "name": "Savvy Revenue (Andrew Lolk)",
+  "url": "https://savvyrevenue.com/blog/",
+  "feed": "",
+  "folder": "PPC",
+  "active": true
+ },
+ {
+  "id": "searchenginejournal-com",
+  "name": "Search Engine Journal",
+  "url": "https://www.searchenginejournal.com/",
+  "feed": "https://www.searchenginejournal.com/category/paid-media/pay-per-click/feed/",
+  "folder": "PPC",
+  "active": true
+ },
+ {
+  "id": "searchengineland-com",
+  "name": "Search Engine Land",
+  "url": "https://searchengineland.com/",
+  "feed": "https://searchengineland.com/feed",
+  "folder": "PPC",
+  "active": true
+ },
+ {
+  "id": "seroundtable-com",
+  "name": "Search Engine Roundtable",
+  "url": "https://www.seroundtable.com/",
+  "feed": "",
+  "folder": "PPC",
+  "active": true
+ },
+ {
+  "id": "blog-sklik-cz",
+  "name": "Sklik blog",
+  "url": "https://blog.seznam.cz/stitek/sklik/",
+  "feed": "",
+  "folder": "PPC",
+  "active": true
+ },
+ {
+  "id": "socialmediaexaminer-com",
+  "name": "Social Media Examiner",
+  "url": "https://www.socialmediaexaminer.com/",
+  "feed": "https://www.socialmediaexaminer.com/feed/",
+  "folder": "PPC",
+  "active": true
+ },
+ {
+  "id": "themediabuyer-northbeam-io",
+  "name": "The Media Buyer (Northbeam)",
+  "url": "https://themediabuyer.northbeam.io/",
+  "feed": "",
+  "folder": "PPC",
+  "active": true
+ },
+ {
+  "id": "ads-tiktok-com-business-en-blog",
+  "name": "TikTok for Business",
+  "url": "https://ads.tiktok.com/business/en/blog",
+  "feed": "",
+  "folder": "PPC",
+  "active": true
+ },
+ {
+  "id": "wordstream-com-blog",
+  "name": "WordStream",
+  "url": "https://www.wordstream.com/blog",
+  "feed": "https://www.wordstream.com/feed",
+  "folder": "PPC",
+  "active": true
+ },
+ {
+  "id": "zatomarketing-com-blog",
+  "name": "ZATO (Kirk Williams)",
+  "url": "https://zatomarketing.com/blog",
+  "feed": "",
+  "folder": "PPC",
+  "active": true
+ },
+ {
+  "id": "adalysis-com-blog",
+  "name": "Adalysis",
+  "url": "https://adalysis.com/blog/",
+  "feed": "https://adalysis.com/feed/",
+  "folder": "PPC s AI",
+  "active": true
+ },
+ {
+  "id": "aifirst-cz",
+  "name": "AI First",
+  "url": "https://www.aifirst.cz/",
+  "feed": "https://www.aifirst.cz/rss.xml",
+  "folder": "PPC s AI",
+  "active": true
+ },
+ {
+  "id": "castle-co-uk-ppc",
+  "name": "Castle (PPC)",
+  "url": "https://castle.co.uk/ppc/",
+  "feed": "",
+  "folder": "PPC s AI",
+  "active": true
+ },
+ {
+  "id": "github-com-agricidaniel-claude-ads",
+  "name": "GitHub: claude-ads",
+  "url": "https://github.com/AgriciDaniel/claude-ads",
+  "feed": "",
+  "folder": "PPC s AI",
+  "active": true
+ },
+ {
+  "id": "github-com-coreyhaines31-marketingskills",
+  "name": "GitHub: marketingskills",
+  "url": "https://github.com/coreyhaines31/marketingskills",
+  "feed": "",
+  "folder": "PPC s AI",
+  "active": true
+ },
+ {
+  "id": "github-com-kayvink-paid-ads-skills",
+  "name": "GitHub: paid-ads-skills",
+  "url": "https://github.com/kayvink/paid-ads-skills",
+  "feed": "",
+  "folder": "PPC s AI",
+  "active": true
+ },
+ {
+  "id": "ads-developers-googleblog-com",
+  "name": "Google Ads Developer Blog",
+  "url": "https://ads-developers.googleblog.com/",
+  "feed": "",
+  "folder": "PPC s AI",
+  "active": true
+ },
+ {
+  "id": "github-com-googleads-google-ads-mcp",
+  "name": "Google Ads MCP (GitHub)",
+  "url": "https://github.com/googleads/google-ads-mcp/releases",
+  "feed": "",
+  "folder": "PPC s AI",
+  "active": true
+ },
+ {
+  "id": "jyll-ca-insidegoogleads",
+  "name": "Inside Google Ads (Jyll Saskin Gales)",
+  "url": "https://jyll.ca/insidegoogleads",
+  "feed": "",
+  "folder": "PPC s AI",
+  "active": true
+ },
+ {
+  "id": "karooya-com-blog",
+  "name": "Karooya PPCChat",
+  "url": "https://www.karooya.com/blog/",
+  "feed": "https://www.karooya.com/blog/feed/",
+  "folder": "PPC s AI",
+  "active": true
+ },
+ {
+  "id": "marketak-ze-severu-cz",
+  "name": "Markeťák ze severu",
+  "url": "https://marketak-ze-severu.cz/",
+  "feed": "https://marketak-ze-severu.cz/feed/",
+  "folder": "PPC s AI",
+  "active": true
+ },
+ {
+  "id": "matejsandor-sk-blog",
+  "name": "Matej Šandor",
+  "url": "https://matejsandor.sk/blog",
+  "feed": "",
+  "folder": "PPC s AI",
+  "active": true
+ },
+ {
+  "id": "developers-facebook-com-documentation-mcp",
+  "name": "Meta MCP dokumentácia",
+  "url": "https://developers.facebook.com/documentation/mcp",
+  "feed": "",
+  "folder": "PPC s AI",
+  "active": true
+ },
+ {
+  "id": "mikerhodes-com-au",
+  "name": "Mike Rhodes (8020 Agent)",
+  "url": "https://mikerhodes.com.au/",
+  "feed": "",
+  "folder": "PPC s AI",
+  "active": true
+ },
+ {
+  "id": "nilsrooijmans-com",
+  "name": "Nils Rooijmans",
+  "url": "https://nilsrooijmans.com/",
+  "feed": "",
+  "folder": "PPC s AI",
+  "active": true
+ },
+ {
+  "id": "vzdelavani-placement-cz-navody",
+  "name": "Placement – návody",
+  "url": "https://vzdelavani.placement.cz/navody",
+  "feed": "",
+  "folder": "PPC s AI",
+  "active": true
+ },
+ {
+  "id": "ppcmastery-com-newsletter",
+  "name": "PPC Mastery",
+  "url": "https://www.ppcmastery.com/newsletter",
+  "feed": "",
+  "folder": "PPC s AI",
+  "active": true
+ },
+ {
+  "id": "ppcmastery-com-podcast",
+  "name": "PPC Mastery podcast",
+  "url": "https://www.ppcmastery.com/podcast",
+  "feed": "",
+  "folder": "PPC s AI",
+  "active": true
+ },
+ {
+  "id": "optmyzr-com-ppctownhall",
+  "name": "PPC Town Hall (Optmyzr)",
+  "url": "https://www.optmyzr.com/ppctownhall/",
+  "feed": "",
+  "folder": "PPC s AI",
+  "active": true
+ },
+ {
+  "id": "ppc-io-blog",
+  "name": "ppc.io blog",
+  "url": "https://ppc.io/blog",
+  "feed": "",
+  "folder": "PPC s AI",
+  "active": true
+ },
+ {
+  "id": "ppcone-cz",
+  "name": "PPCone",
+  "url": "https://ppcone.cz/blog/",
+  "feed": "",
+  "folder": "PPC s AI",
+  "active": true
+ },
+ {
+  "id": "digitalboom-sk-pripadove-studie",
+  "name": "Digital Boom",
+  "url": "https://www.digitalboom.sk/pripadove-studie/",
+  "feed": "",
+  "folder": "Prípadové štúdie",
+  "active": true
+ },
+ {
+  "id": "effectix-sk-referencie",
+  "name": "Effectix",
+  "url": "https://effectix.sk/referencie/",
+  "feed": "",
+  "folder": "Prípadové štúdie",
+  "active": true
+ },
+ {
+  "id": "haus-io-case-studies",
+  "name": "Haus – case studies",
+  "url": "https://haus.io/case-studies",
+  "feed": "",
+  "folder": "Prípadové štúdie",
+  "active": true
+ },
+ {
+  "id": "ifocus-sk-pripadove-studie",
+  "name": "iFocus",
+  "url": "https://www.ifocus.sk/pripadove-studie/",
+  "feed": "",
+  "folder": "Prípadové štúdie",
+  "active": true
+ },
+ {
+  "id": "interteammarketing-com-case-study-tags-ppc",
+  "name": "Interteam – PPC case studies",
+  "url": "https://www.interteammarketing.com/case-study-tags/ppc",
+  "feed": "",
+  "folder": "Prípadové štúdie",
+  "active": true
+ },
+ {
+  "id": "lighthousems-sk-case-study",
+  "name": "Lighthouse",
+  "url": "https://www.lighthousems.sk/case-study/",
+  "feed": "",
+  "folder": "Prípadové štúdie",
+  "active": true
+ },
+ {
+  "id": "mergado-com-mergado-case-studies",
+  "name": "Mergado – case studies",
+  "url": "https://www.mergado.com/mergado-case-studies",
+  "feed": "",
+  "folder": "Prípadové štúdie",
+  "active": true
+ },
+ {
+  "id": "facebook-com-business-success",
+  "name": "Meta – Success stories",
+  "url": "https://www.facebook.com/business/success",
+  "feed": "",
+  "folder": "Prípadové štúdie",
+  "active": true
+ },
+ {
+  "id": "ppcprofits-cz-en-case-studies",
+  "name": "PPC Profits",
+  "url": "https://www.ppcprofits.cz/en/case-studies",
+  "feed": "",
+  "folder": "Prípadové štúdie",
+  "active": true
+ },
+ {
+  "id": "riesenia-com-referencie",
+  "name": "RIESENIA – referencie",
+  "url": "https://www.riesenia.com/referencie",
+  "feed": "",
+  "folder": "Prípadové štúdie",
+  "active": true
+ },
+ {
+  "id": "scandiweb-com-blog-category-digital-growth-ppc",
+  "name": "Scandiweb – PPC",
+  "url": "https://scandiweb.com/blog/category/digital-growth/ppc",
+  "feed": "",
+  "folder": "Prípadové štúdie",
+  "active": true
+ },
+ {
+  "id": "socials-cz-pripadove-studie",
+  "name": "Socials",
+  "url": "https://socials.cz/pripadove-studie",
+  "feed": "",
+  "folder": "Prípadové štúdie",
+  "active": true
+ },
+ {
+  "id": "triad-sk-works",
+  "name": "TRIAD – works",
+  "url": "https://triad.sk/works",
+  "feed": "",
+  "folder": "Prípadové štúdie",
+  "active": true
+ },
+ {
+  "id": "tronos-sk-pripadove-studie",
+  "name": "Tronos",
+  "url": "https://www.tronos.sk/pripadove-studie/",
+  "feed": "",
+  "folder": "Prípadové štúdie",
+  "active": true
+ },
+ {
+  "id": "ui42-sk-projekty",
+  "name": "ui42",
+  "url": "https://www.ui42.sk/projekty",
+  "feed": "",
+  "folder": "Prípadové štúdie",
+  "active": true
+ },
+ {
+  "id": "venalicium-sk-case-studies",
+  "name": "Venalicium",
+  "url": "https://www.venalicium.sk/case-studies/",
+  "feed": "",
+  "folder": "Prípadové štúdie",
+  "active": true
+ },
+ {
+  "id": "visibility-sk-referencie",
+  "name": "Visibility – referencie",
+  "url": "https://visibility.sk/referencie/",
+  "feed": "",
+  "folder": "Prípadové štúdie",
+  "active": true
+ },
+ {
+  "id": "vizartagency-sk-case-studies",
+  "name": "VIZART",
+  "url": "https://vizartagency.sk/case-studies/",
+  "feed": "",
+  "folder": "Prípadové štúdie",
+  "active": true
+ },
+ {
+  "id": "viziora-sk-pripadove-studie",
+  "name": "Viziora",
+  "url": "https://www.viziora.sk/pripadove-studie/",
+  "feed": "",
+  "folder": "Prípadové štúdie",
+  "active": true
+ },
+ {
+  "id": "webtonic-io-blog",
+  "name": "Webtonic",
+  "url": "https://www.webtonic.io/blog",
+  "feed": "",
+  "folder": "Prípadové štúdie",
+  "active": true
+ },
+ {
+  "id": "business-google-com-en-all-think",
+  "name": "Think with Google",
+  "url": "https://business.google.com/en-all/think/",
+  "feed": "",
+  "folder": "Think with Google",
+  "active": true
+ }
+]
