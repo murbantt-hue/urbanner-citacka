@@ -4,4 +4,5 @@ Skript `fetch.py` každé 3 hodiny (GitHub Actions) prejde zdroje zo `sources.js
 nájde nové články a zapíše ich do `data/new_items.json`. Stav zdrojov je v `data/status.json`.
 Claude potom spracuje iba nové články a zapíše ich do Command Center (sekcia Novinky).
 
-Zdroj pozastavíš nastavením `"active": false` v `sources.json`.
+`sources.json` sa synchronizuje automaticky so zdrojmi v Command Center (Novinky → Spravovať zdroje)
+pri každom spracovaní v Claude (5:41 a 16:41). Ručne ho netreba upravovať.
