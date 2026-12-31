@@ -1,1 +1,1142 @@
-{}
+{
+ "campaignlive-co-uk": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "",
+  "feed": "",
+  "err": "Stránka vrátila chybu 403 (blokuje čítanie).",
+  "status": "err"
+ },
+ "adweek-com": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://www.adweek.com/feed/",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-30"
+ },
+ "thedrum-com": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "",
+  "feed": "",
+  "err": "Stránka vrátila chybu 403 (blokuje čítanie).",
+  "status": "err"
+ },
+ "copyblogger-com": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://copyblogger.com/feed/",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-28"
+ },
+ "martech-org": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://martech.org/feed/",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-23"
+ },
+ "practicalecommerce-com": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://www.practicalecommerce.com/feed",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-31"
+ },
+ "neilpatel-com-blog": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://neilpatel.com/blog/feed/",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-30"
+ },
+ "levosphere-com": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "",
+  "feed": "",
+  "err": "Stránku sa nepodarilo načítať (SSLError).",
+  "status": "err"
+ },
+ "seths-blog": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://seths.blog/feed/",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-31"
+ },
+ "copyhackers-com": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://copyhackers.com/feed/",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-04-14"
+ },
+ "mam-cz": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "",
+  "feed": "https://mam.cz/feed/",
+  "err": "Stránka vrátila chybu 429 (blokuje čítanie).",
+  "status": "err"
+ },
+ "blog-hubspot-com-marketing": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://blog.hubspot.com/marketing/rss.xml",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-30"
+ },
+ "adage-com": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "",
+  "feed": "",
+  "err": "Stránka vrátila chybu 403 (blokuje čítanie).",
+  "status": "err"
+ },
+ "motionapp-com-blog": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "marketingexamples-com": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "emarketer-com-articles": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "",
+  "feed": "",
+  "err": "Stránka vrátila chybu 403 (blokuje čítanie).",
+  "status": "err"
+ },
+ "contentmarketinginstitute-com": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://contentmarketinginstitute.com/rss.xml",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-22"
+ },
+ "digiday-com-marketing": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://digiday.com/feed/",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-31"
+ },
+ "convinceandconvert-com": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "mediaguru-cz": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://www.mediaguru.cz/rss/nejnovejsi",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-31"
+ },
+ "basta-digital": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "",
+  "feed": "",
+  "err": "Stránku sa nepodarilo načítať (SSLError).",
+  "status": "err"
+ },
+ "elite-sk-blog": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "",
+  "feed": "",
+  "err": "Stránka vrátila chybu 404.",
+  "status": "err"
+ },
+ "adsoftheworld-com": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "riesenia-com-blog": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://www.riesenia.com/blog/feed/",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-22"
+ },
+ "nydrle-cz-blog": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "",
+  "feed": "",
+  "err": "Stránka vrátila chybu 404.",
+  "status": "err"
+ },
+ "wavemakerglobal-com-sk": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "",
+  "feed": "",
+  "err": "Stránka vrátila chybu 403 (blokuje čítanie).",
+  "status": "err"
+ },
+ "lkmedia-cz-blog": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "ama-org": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://www.ama.org/feed/",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-18"
+ },
+ "foreplay-co-blog": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "blog-triad-sk": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://blog.triad.sk/feed/",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-24"
+ },
+ "dandad-org": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "dase-sk": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://www.dase-analytics.com/blog/sk/feed/",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-31"
+ },
+ "effie-sk": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "Na stránke sa nenašli žiadne články.",
+  "status": "err"
+ },
+ "byronsharp-wordpress-com": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "journalofadvertisingresearch-com": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "",
+  "feed": "",
+  "err": "Stránka vrátila chybu 403 (blokuje čítanie).",
+  "status": "err"
+ },
+ "canneslions-com-news": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "effie-org": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "zlatyklinec-sk": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "visibility-sk-blog": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://visibility.sk/blog/feed/",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-29"
+ },
+ "lumen-research-com": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://lumen-research.com/feed/",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-05-26"
+ },
+ "amplified-co": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "msi-org": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "thinkbox-tv": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "aprildunford-com": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "Na stránke sa nenašli žiadne články.",
+  "status": "err"
+ },
+ "ebiquity-com": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "",
+  "feed": "",
+  "err": "Stránka vrátila chybu 403 (blokuje čítanie).",
+  "status": "err"
+ },
+ "ipa-co-uk": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "kantar-com-inspiration": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "analyticpartners-com": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "marketingweek-com": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "",
+  "feed": "",
+  "err": "Stránka vrátila chybu 403 (blokuje čítanie).",
+  "status": "err"
+ },
+ "business-linkedin-com-marketing-solutions-b2b-institute": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "effie-cz": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "astroten-co-uk": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "Na stránke sa nenašli žiadne články.",
+  "status": "err"
+ },
+ "strategie-hnonline-sk": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "",
+  "feed": "",
+  "err": "Stránka vrátila chybu 403 (blokuje čítanie).",
+  "status": "err"
+ },
+ "eatbigfish-com": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "bobhoffmanswebsite-com-blog": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "",
+  "feed": "",
+  "err": "Stránka vrátila chybu 404.",
+  "status": "err"
+ },
+ "thetomroach-com": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://thetomroach.com/feed/",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-31"
+ },
+ "gotracksuit-com": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "",
+  "feed": "",
+  "err": "Stránka vrátila chybu 429 (blokuje čítanie).",
+  "status": "err"
+ },
+ "wynter-com-post": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "",
+  "feed": "",
+  "err": "Stránka vrátila chybu 404.",
+  "status": "err"
+ },
+ "magicnumbers-co-uk": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "hbr-org-topic-subject-marketing": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "github-com-google-meridian-releases": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://github.com/google/meridian/releases.atom",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-16"
+ },
+ "marketingsociety-com": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://www.marketingsociety.com/rss.xml",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-31"
+ },
+ "system1group-com-blog": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://system1group.com/feed",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-18"
+ },
+ "getrecast-com-blog": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://getrecast.com/feed/",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-17"
+ },
+ "simoahava-com": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://www.simoahava.com/index.xml",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-10-13"
+ },
+ "strategie-cz": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://www.e15.cz/rss",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-31"
+ },
+ "commonthreadco-com-blogs-coachs-corner": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://commonthreadco.com/blogs/coachs-corner.atom",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-31"
+ },
+ "boosters-sk-blog": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://boosters.sk/feed/",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-10"
+ },
+ "ecommercebridge-sk": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://www.ecommercebridge.sk/feed/",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-31"
+ },
+ "blog-google-products-ads-commerce": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://blog.google/products/ads-commerce/rss/",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-28"
+ },
+ "foxwelldigital-com-blog": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://www.foxwelldigital.com/blog?format=rss",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-31"
+ },
+ "github-com-facebookexperimental-robyn-releases": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "buttondown-com-brandonmangan-archive": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://buttondown.com/brandonmangan/rss",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-28"
+ },
+ "support-google-com-google-ads-announcements": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "",
+  "feed": "",
+  "err": "Stránka vrátila chybu 404.",
+  "status": "err"
+ },
+ "support-google-com-merchants-announcements": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "",
+  "feed": "",
+  "err": "Stránka vrátila chybu 404.",
+  "status": "err"
+ },
+ "bi-team-blogs": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "haus-io-blog": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "about-ads-microsoft-com-en-blog": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://about.ads.microsoft.com/en/blog/rss/",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "scrinteractive-sk-novinky-a-clanky": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "jonloomer-com": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://www.jonloomer.com/feed/",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-29"
+ },
+ "hanakobzova-cz": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://hanakobzova.cz/feed/",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-01"
+ },
+ "analyticsmania-com-blog": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "ppc-land": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://ppc.land/rss/",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-31"
+ },
+ "ppc-live": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://www.ppc.live/blog-feed.xml",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-28"
+ },
+ "savvyrevenue-com-blog": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://savvyrevenue.com/rss.xml",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-15"
+ },
+ "searchenginejournal-com": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://www.searchenginejournal.com/category/paid-media/pay-per-click/feed/",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-31"
+ },
+ "searchengineland-com": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "",
+  "feed": "https://searchengineland.com/feed",
+  "err": "Stránka vrátila chybu 403 (blokuje čítanie).",
+  "status": "err"
+ },
+ "optmyzr-com-blog": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://www.optmyzr.com/blog/index.xml",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-23"
+ },
+ "socialmediaexaminer-com": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://www.socialmediaexaminer.com/feed/",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-31"
+ },
+ "ppcnewsfeed-com": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://ppcnewsfeed.com/feed/",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-31"
+ },
+ "ppchero-com": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://www.ppchero.com/feed/",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-16"
+ },
+ "seroundtable-com": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://www.seroundtable.com/index.rdf",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-31"
+ },
+ "business-pinterest-com-blog": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "blog-sklik-cz": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://blog.seznam.cz/stitek/sklik/feed/",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-11"
+ },
+ "adalysis-com-blog": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://adalysis.com/feed/",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-07"
+ },
+ "wordstream-com-blog": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://www.wordstream.com/feed",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-21"
+ },
+ "zatomarketing-com-blog": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://zatomarketing.com/blog/rss.xml",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-29"
+ },
+ "aifirst-cz": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://www.aifirst.cz/rss.xml",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-28"
+ },
+ "applovin-com-blog": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "github-com-agricidaniel-claude-ads": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "themediabuyer-northbeam-io": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "github-com-coreyhaines31-marketingskills": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "github-com-kayvink-paid-ads-skills": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "warc-com": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "github-com-googleads-google-ads-mcp": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://github.com/googleads/google-ads-mcp/releases.atom",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-14"
+ },
+ "jyll-ca-insidegoogleads": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://jyll.ca/insidegoogleads?format=rss",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-31"
+ },
+ "matejsandor-sk-blog": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "marketak-ze-severu-cz": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://marketak-ze-severu.cz/feed/",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-18"
+ },
+ "mikerhodes-com-au": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "Na stránke sa nenašli žiadne články.",
+  "status": "err"
+ },
+ "ads-developers-googleblog-com": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://developers.google.com/ads/blog/rss.xml",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-18"
+ },
+ "nielsen-com-insights": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "karooya-com-blog": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://www.karooya.com/blog/feed/",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-23"
+ },
+ "ppcmastery-com-newsletter": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://www.ppcmastery.com/rss.xml",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-09-09"
+ },
+ "ppcmastery-com-podcast": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://www.ppcmastery.com/rss.xml",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-09-09"
+ },
+ "ppc-io-blog": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "optmyzr-com-ppctownhall": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://www.optmyzr.com/ppctownhall/index.xml",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-10-07"
+ },
+ "nilsrooijmans-com": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "ppcone-cz": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "vzdelavani-placement-cz-navody": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "haus-io-case-studies": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "mergado-com-mergado-case-studies": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://www.mergado.com/rss.xml",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-14"
+ },
+ "interteammarketing-com-case-study-tags-ppc": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "ifocus-sk-pripadove-studie": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://www.ifocus.sk/feed/",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-17"
+ },
+ "lighthousems-sk-case-study": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "",
+  "feed": "",
+  "err": "Stránka vrátila chybu 404.",
+  "status": "err"
+ },
+ "castle-co-uk-ppc": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "Na stránke sa nenašli žiadne články.",
+  "status": "err"
+ },
+ "riesenia-com-referencie": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "socials-cz-pripadove-studie": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "",
+  "feed": "",
+  "err": "Stránka vrátila chybu 404.",
+  "status": "err"
+ },
+ "scandiweb-com-blog-category-digital-growth-ppc": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://scandiweb.com/blog/feed/",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-10"
+ },
+ "mckinsey-com-capabilities-growth-marketing-and-sales-our-ins": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "",
+  "feed": "",
+  "err": "Stránka neodpovedala včas.",
+  "status": "err"
+ },
+ "tronos-sk-pripadove-studie": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://www.tronos.sk/feed/",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-30"
+ },
+ "effectix-sk-referencie": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "developers-facebook-com-documentation-mcp": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "venalicium-sk-case-studies": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://www.venalicium.sk/feed/",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-28"
+ },
+ "vizartagency-sk-case-studies": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://vizartagency.sk/feed/",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-31"
+ },
+ "viziora-sk-pripadove-studie": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "business-google-com-en-all-think": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "triad-sk-works": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "webtonic-io-blog": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "ppcprofits-cz-en-case-studies": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "facebook-com-business-success": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "digitalboom-sk-pripadove-studie": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "visibility-sk-referencie": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "rss",
+  "feed": "https://visibility.sk/referencie/feed/",
+  "err": "",
+  "status": "ok",
+  "lastItem": "2026-12-16"
+ },
+ "ui42-sk-projekty": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "ads-tiktok-com-business-en-blog": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "facebook-com-business-news": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ },
+ "marketingscience-info": {
+  "last": "2026-12-31T20:51:11+00:00",
+  "type": "web",
+  "feed": "",
+  "err": "",
+  "status": "ok",
+  "lastItem": ""
+ }
+}
