@@ -59,7 +59,7 @@
   "id": "mediaguru-cz",
   "name": "MediaGuru",
   "url": "https://www.mediaguru.cz/marketing",
-  "feed": "",
+  "feed": "https://www.mediaguru.cz/rss/nejnovejsi",
   "folder": "Brand",
   "active": true
  },
@@ -75,7 +75,7 @@
   "id": "contentmarketinginstitute-com",
   "name": "Content Marketing Institute",
   "url": "https://contentmarketinginstitute.com/",
-  "feed": "",
+  "feed": "https://contentmarketinginstitute.com/rss.xml",
   "folder": "Digital marketing",
   "active": true
  },
@@ -91,7 +91,7 @@
   "id": "copyblogger-com",
   "name": "Copyblogger",
   "url": "https://copyblogger.com/",
-  "feed": "",
+  "feed": "https://copyblogger.com/feed/",
   "folder": "Digital marketing",
   "active": true
  },
@@ -115,7 +115,7 @@
   "id": "neilpatel-com-blog",
   "name": "Neil Patel",
   "url": "https://neilpatel.com/blog/",
-  "feed": "",
+  "feed": "https://neilpatel.com/blog/feed/",
   "folder": "Digital marketing",
   "active": true
  },
@@ -123,7 +123,7 @@
   "id": "practicalecommerce-com",
   "name": "Practical Ecommerce",
   "url": "https://www.practicalecommerce.com/",
-  "feed": "",
+  "feed": "https://www.practicalecommerce.com/feed",
   "folder": "Digital marketing",
   "active": true
  },
@@ -203,7 +203,7 @@
   "id": "digiday-com-marketing",
   "name": "Digiday",
   "url": "https://digiday.com/marketing/",
-  "feed": "",
+  "feed": "https://digiday.com/feed/",
   "folder": "Marketing blogy EN",
   "active": true
  },
@@ -227,7 +227,7 @@
   "id": "dase-sk",
   "name": "DASE",
   "url": "https://www.dase-analytics.com/blog/sk/",
-  "feed": "",
+  "feed": "https://www.dase-analytics.com/blog/sk/feed/",
   "folder": "Marketing blogy SK",
   "active": true
  },
@@ -259,7 +259,7 @@
   "id": "riesenia-com-blog",
   "name": "RIESENIA",
   "url": "https://www.riesenia.com/blog",
-  "feed": "",
+  "feed": "https://www.riesenia.com/blog/feed/",
   "folder": "Marketing blogy SK",
   "active": true
  },
@@ -275,7 +275,7 @@
   "id": "blog-triad-sk",
   "name": "TRIAD",
   "url": "https://blog.triad.sk/",
-  "feed": "",
+  "feed": "https://blog.triad.sk/feed/",
   "folder": "Marketing blogy SK",
   "active": true
  },
@@ -283,7 +283,7 @@
   "id": "visibility-sk-blog",
   "name": "Visibility (BE VISIBLE!)",
   "url": "https://visibility.sk/blog/",
-  "feed": "",
+  "feed": "https://visibility.sk/blog/feed/",
   "folder": "Marketing blogy SK",
   "active": true
  },
@@ -307,7 +307,7 @@
   "id": "ama-org",
   "name": "American Marketing Association",
   "url": "https://www.ama.org/",
-  "feed": "",
+  "feed": "https://www.ama.org/feed/",
   "folder": "Marketingová veda",
   "active": true
  },
@@ -371,7 +371,7 @@
   "id": "lumen-research-com",
   "name": "Lumen Research",
   "url": "https://lumen-research.com/",
-  "feed": "",
+  "feed": "https://lumen-research.com/feed/",
   "folder": "Marketingová veda",
   "active": true
  },
@@ -387,7 +387,7 @@
   "id": "system1group-com-blog",
   "name": "System1",
   "url": "https://system1group.com/blog",
-  "feed": "",
+  "feed": "https://system1group.com/feed",
   "folder": "Marketingová veda",
   "active": true
  },
@@ -418,15 +418,15 @@
  {
   "id": "aprildunford-com",
   "name": "April Dunford",
-  "url": "https://www.aprildunford.com/",
-  "feed": "",
+  "url": "https://aprildunford.substack.com/",
+  "feed": "https://aprildunford.substack.com/feed",
   "folder": "Marketingové stratégie",
   "active": true
  },
  {
   "id": "astroten-co-uk",
   "name": "Astroten (Richard Shotton)",
-  "url": "https://www.astroten.co.uk/",
+  "url": "https://www.astroten.co.uk/blog",
   "feed": "",
   "folder": "Marketingové stratégie",
   "active": true
@@ -499,7 +499,7 @@
   "id": "strategie-cz",
   "name": "Strategie.cz",
   "url": "https://www.strategie.cz/",
-  "feed": "",
+  "feed": "https://www.e15.cz/rss",
   "folder": "Marketingové stratégie",
   "active": true
  },
@@ -514,7 +514,7 @@
  {
   "id": "bobhoffmanswebsite-com-blog",
   "name": "The Ad Contrarian (Bob Hoffman)",
-  "url": "https://www.bobhoffmanswebsite.com/blog",
+  "url": "https://www.bobhoffmanswebsite.com/newsletters",
   "feed": "",
   "folder": "Marketingové stratégie",
   "active": true
@@ -523,7 +523,7 @@
   "id": "marketingsociety-com",
   "name": "The Marketing Society",
   "url": "https://www.marketingsociety.com/",
-  "feed": "",
+  "feed": "https://www.marketingsociety.com/rss.xml",
   "folder": "Marketingové stratégie",
   "active": true
  },
@@ -538,7 +538,7 @@
  {
   "id": "gotracksuit-com",
   "name": "Tracksuit",
-  "url": "https://www.gotracksuit.com/",
+  "url": "https://www.gotracksuit.com/blog",
   "feed": "",
   "folder": "Marketingové stratégie",
   "active": true
@@ -546,7 +546,7 @@
  {
   "id": "wynter-com-post",
   "name": "Wynter (Peep Laja)",
-  "url": "https://wynter.com/post",
+  "url": "https://wynter.com/blog",
   "feed": "",
   "folder": "Marketingové stratégie",
   "active": true
@@ -563,7 +563,7 @@
   "id": "github-com-google-meridian-releases",
   "name": "Google Meridian (GitHub)",
   "url": "https://github.com/google/meridian/releases",
-  "feed": "",
+  "feed": "https://github.com/google/meridian/releases.atom",
   "folder": "Meranie",
   "active": true
  },
@@ -587,7 +587,7 @@
   "id": "getrecast-com-blog",
   "name": "Recast",
   "url": "https://getrecast.com/blog/",
-  "feed": "",
+  "feed": "https://getrecast.com/feed/",
   "folder": "Meranie",
   "active": true
  },
@@ -611,7 +611,7 @@
   "id": "boosters-sk-blog",
   "name": "Boosters.sk",
   "url": "https://boosters.sk/blog/",
-  "feed": "",
+  "feed": "https://boosters.sk/feed/",
   "folder": "PPC",
   "active": true
  },
@@ -619,7 +619,7 @@
   "id": "commonthreadco-com-blogs-coachs-corner",
   "name": "Common Thread Collective",
   "url": "https://commonthreadco.com/blogs/coachs-corner",
-  "feed": "",
+  "feed": "https://commonthreadco.com/blogs/coachs-corner.atom",
   "folder": "PPC",
   "active": true
  },
@@ -627,7 +627,7 @@
   "id": "ecommercebridge-sk",
   "name": "Ecommerce Bridge",
   "url": "https://www.ecommercebridge.sk/",
-  "feed": "",
+  "feed": "https://www.ecommercebridge.sk/feed/",
   "folder": "PPC",
   "active": true
  },
@@ -635,7 +635,7 @@
   "id": "foxwelldigital-com-blog",
   "name": "Foxwell Digital (Andrew Foxwell)",
   "url": "https://www.foxwelldigital.com/blog",
-  "feed": "",
+  "feed": "https://www.foxwelldigital.com/blog?format=rss",
   "folder": "PPC",
   "active": true
  },
@@ -651,14 +651,14 @@
   "id": "buttondown-com-brandonmangan-archive",
   "name": "Google Ads changes (Brandon Mangan)",
   "url": "https://buttondown.com/brandonmangan/archive/",
-  "feed": "",
+  "feed": "https://buttondown.com/brandonmangan/rss",
   "folder": "PPC",
   "active": true
  },
  {
   "id": "support-google-com-google-ads-announcements",
   "name": "Google Ads Help – oznámenia",
-  "url": "https://support.google.com/google-ads/announcements",
+  "url": "https://support.google.com/google-ads/announcements/9048695?hl=en",
   "feed": "",
   "folder": "PPC",
   "active": true
@@ -682,7 +682,7 @@
  {
   "id": "support-google-com-merchants-announcements",
   "name": "Merchant Center – oznámenia",
-  "url": "https://support.google.com/merchants/announcements",
+  "url": "https://support.google.com/merchants/announcements/6192467?hl=en",
   "feed": "",
   "folder": "PPC",
   "active": true
@@ -699,7 +699,7 @@
   "id": "about-ads-microsoft-com-en-blog",
   "name": "Microsoft Advertising",
   "url": "https://about.ads.microsoft.com/en/blog",
-  "feed": "",
+  "feed": "https://about.ads.microsoft.com/en/blog/rss/",
   "folder": "PPC",
   "active": true
  },
@@ -707,7 +707,7 @@
   "id": "optmyzr-com-blog",
   "name": "Optmyzr blog",
   "url": "https://www.optmyzr.com/blog/",
-  "feed": "",
+  "feed": "https://www.optmyzr.com/blog/index.xml",
   "folder": "PPC",
   "active": true
  },
@@ -739,7 +739,7 @@
   "id": "ppc-live",
   "name": "PPC Live",
   "url": "https://www.ppc.live/",
-  "feed": "",
+  "feed": "https://www.ppc.live/blog-feed.xml",
   "folder": "PPC",
   "active": true
  },
@@ -755,7 +755,7 @@
   "id": "savvyrevenue-com-blog",
   "name": "Savvy Revenue (Andrew Lolk)",
   "url": "https://savvyrevenue.com/blog/",
-  "feed": "",
+  "feed": "https://savvyrevenue.com/rss.xml",
   "folder": "PPC",
   "active": true
  },
@@ -779,7 +779,7 @@
   "id": "seroundtable-com",
   "name": "Search Engine Roundtable",
   "url": "https://www.seroundtable.com/",
-  "feed": "",
+  "feed": "https://www.seroundtable.com/index.rdf",
   "folder": "PPC",
   "active": true
  },
@@ -787,7 +787,7 @@
   "id": "blog-sklik-cz",
   "name": "Sklik blog",
   "url": "https://blog.seznam.cz/stitek/sklik/",
-  "feed": "",
+  "feed": "https://blog.seznam.cz/stitek/sklik/feed/",
   "folder": "PPC",
   "active": true
  },
@@ -827,7 +827,7 @@
   "id": "zatomarketing-com-blog",
   "name": "ZATO (Kirk Williams)",
   "url": "https://zatomarketing.com/blog",
-  "feed": "",
+  "feed": "https://zatomarketing.com/blog/rss.xml",
   "folder": "PPC",
   "active": true
  },
@@ -850,7 +850,7 @@
  {
   "id": "castle-co-uk-ppc",
   "name": "Castle (PPC)",
-  "url": "https://castle.co.uk/ppc/",
+  "url": "https://castle.co.uk/articles/",
   "feed": "",
   "folder": "PPC s AI",
   "active": true
@@ -883,7 +883,7 @@
   "id": "ads-developers-googleblog-com",
   "name": "Google Ads Developer Blog",
   "url": "https://ads-developers.googleblog.com/",
-  "feed": "",
+  "feed": "https://developers.google.com/ads/blog/rss.xml",
   "folder": "PPC s AI",
   "active": true
  },
@@ -891,7 +891,7 @@
   "id": "github-com-googleads-google-ads-mcp",
   "name": "Google Ads MCP (GitHub)",
   "url": "https://github.com/googleads/google-ads-mcp/releases",
-  "feed": "",
+  "feed": "https://github.com/googleads/google-ads-mcp/releases.atom",
   "folder": "PPC s AI",
   "active": true
  },
@@ -899,7 +899,7 @@
   "id": "jyll-ca-insidegoogleads",
   "name": "Inside Google Ads (Jyll Saskin Gales)",
   "url": "https://jyll.ca/insidegoogleads",
-  "feed": "",
+  "feed": "https://jyll.ca/insidegoogleads?format=rss",
   "folder": "PPC s AI",
   "active": true
  },
@@ -963,7 +963,7 @@
   "id": "ppcmastery-com-newsletter",
   "name": "PPC Mastery",
   "url": "https://www.ppcmastery.com/newsletter",
-  "feed": "",
+  "feed": "https://www.ppcmastery.com/rss.xml",
   "folder": "PPC s AI",
   "active": true
  },
@@ -971,7 +971,7 @@
   "id": "ppcmastery-com-podcast",
   "name": "PPC Mastery podcast",
   "url": "https://www.ppcmastery.com/podcast",
-  "feed": "",
+  "feed": "https://www.ppcmastery.com/rss.xml",
   "folder": "PPC s AI",
   "active": true
  },
@@ -979,7 +979,7 @@
   "id": "optmyzr-com-ppctownhall",
   "name": "PPC Town Hall (Optmyzr)",
   "url": "https://www.optmyzr.com/ppctownhall/",
-  "feed": "",
+  "feed": "https://www.optmyzr.com/ppctownhall/index.xml",
   "folder": "PPC s AI",
   "active": true
  },
@@ -1027,7 +1027,7 @@
   "id": "ifocus-sk-pripadove-studie",
   "name": "iFocus",
   "url": "https://www.ifocus.sk/pripadove-studie/",
-  "feed": "",
+  "feed": "https://www.ifocus.sk/feed/",
   "folder": "Prípadové štúdie",
   "active": true
  },
@@ -1042,7 +1042,7 @@
  {
   "id": "lighthousems-sk-case-study",
   "name": "Lighthouse",
-  "url": "https://www.lighthousems.sk/case-study/",
+  "url": "https://www.lighthousems.sk/case-studies/",
   "feed": "",
   "folder": "Prípadové štúdie",
   "active": true
@@ -1051,7 +1051,7 @@
   "id": "mergado-com-mergado-case-studies",
   "name": "Mergado – case studies",
   "url": "https://www.mergado.com/mergado-case-studies",
-  "feed": "",
+  "feed": "https://www.mergado.com/rss.xml",
   "folder": "Prípadové štúdie",
   "active": true
  },
@@ -1083,14 +1083,14 @@
   "id": "scandiweb-com-blog-category-digital-growth-ppc",
   "name": "Scandiweb – PPC",
   "url": "https://scandiweb.com/blog/category/digital-growth/ppc",
-  "feed": "",
+  "feed": "https://scandiweb.com/blog/feed/",
   "folder": "Prípadové štúdie",
   "active": true
  },
  {
   "id": "socials-cz-pripadove-studie",
   "name": "Socials",
-  "url": "https://socials.cz/pripadove-studie",
+  "url": "https://socials.cz/blog",
   "feed": "",
   "folder": "Prípadové štúdie",
   "active": true
@@ -1107,7 +1107,7 @@
   "id": "tronos-sk-pripadove-studie",
   "name": "Tronos",
   "url": "https://www.tronos.sk/pripadove-studie/",
-  "feed": "",
+  "feed": "https://www.tronos.sk/feed/",
   "folder": "Prípadové štúdie",
   "active": true
  },
@@ -1123,7 +1123,7 @@
   "id": "venalicium-sk-case-studies",
   "name": "Venalicium",
   "url": "https://www.venalicium.sk/case-studies/",
-  "feed": "",
+  "feed": "https://www.venalicium.sk/feed/",
   "folder": "Prípadové štúdie",
   "active": true
  },
@@ -1131,7 +1131,7 @@
   "id": "visibility-sk-referencie",
   "name": "Visibility – referencie",
   "url": "https://visibility.sk/referencie/",
-  "feed": "",
+  "feed": "https://visibility.sk/referencie/feed/",
   "folder": "Prípadové štúdie",
   "active": true
  },
@@ -1139,7 +1139,7 @@
   "id": "vizartagency-sk-case-studies",
   "name": "VIZART",
   "url": "https://vizartagency.sk/case-studies/",
-  "feed": "",
+  "feed": "https://vizartagency.sk/feed/",
   "folder": "Prípadové štúdie",
   "active": true
  },
