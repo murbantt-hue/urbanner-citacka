@@ -1,0 +1,173 @@
+{
+ "updated": "2027-01-01T19:22:52+00:00",
+ "clients": {
+  "test": {
+   "region": "SK",
+   "items": {
+    "notino": {
+     "at": "2027-01-01T19:22:52+00:00",
+     "web": {
+      "err": "Web vrátil chybu 403."
+     },
+     "google": {
+      "region": "SK",
+      "lo": 20000,
+      "hi": 30000,
+      "sample": 100,
+      "formats": {
+       "text": 7,
+       "obrázok": 93
+      },
+      "advertisers": [
+       {
+        "name": "Winner.Shopping s.r.o.",
+        "id": "AR05789379726166458369",
+        "url": "https://adstransparency.google.com/advertiser/AR05789379726166458369?region=SK"
+       },
+       {
+        "name": "Notino, s.r.o.",
+        "id": "AR07510998417372348417",
+        "url": "https://adstransparency.google.com/advertiser/AR07510998417372348417?region=SK"
+       }
+      ],
+      "active7": 100,
+      "longest": [
+       {
+        "format": "obrázok",
+        "days": 1895,
+        "first": "2021-10-25",
+        "last": "2027-01-01",
+        "img": "https://tpc.googlesyndication.com/archive/simgad/17374980395594839750",
+        "url": "https://adstransparency.google.com/advertiser/AR07510998417372348417/creative/CR16370973460291125249?region=SK"
+       },
+       {
+        "format": "obrázok",
+        "days": 1893,
+        "first": "2021-10-25",
+        "last": "2027-01-01",
+        "img": "https://tpc.googlesyndication.com/archive/simgad/5570559370627572688",
+        "url": "https://adstransparency.google.com/advertiser/AR07510998417372348417/creative/CR16422553749773352961?region=SK"
+       },
+       {
+        "format": "obrázok",
+        "days": 1836,
+        "first": "2021-10-25",
+        "last": "2027-01-01",
+        "img": "https://tpc.googlesyndication.com/archive/simgad/13197033135110894954",
+        "url": "https://adstransparency.google.com/advertiser/AR07510998417372348417/creative/CR04716009468377169921?region=SK"
+       },
+       {
+        "format": "obrázok",
+        "days": 268,
+        "first": "2026-04-09",
+        "last": "2027-01-01",
+        "img": "https://tpc.googlesyndication.com/archive/simgad/1983909828066466657",
+        "url": "https://adstransparency.google.com/advertiser/AR07510998417372348417/creative/CR15629298724998479873?region=SK"
+       },
+       {
+        "format": "obrázok",
+        "days": 268,
+        "first": "2026-04-09",
+        "last": "2027-01-01",
+        "img": "https://tpc.googlesyndication.com/archive/simgad/15188788107344429014",
+        "url": "https://adstransparency.google.com/advertiser/AR07510998417372348417/creative/CR08382232868373397505?region=SK"
+       },
+       {
+        "format": "obrázok",
+        "days": 268,
+        "first": "2026-04-09",
+        "last": "2027-01-01",
+        "img": "https://tpc.googlesyndication.com/archive/simgad/12904775030818316869",
+        "url": "https://adstransparency.google.com/advertiser/AR07510998417372348417/creative/CR04451142348516098049?region=SK"
+       }
+      ],
+      "newest": [
+       {
+        "format": "obrázok",
+        "days": 15,
+        "first": "2026-12-08",
+        "last": "2027-01-01",
+        "img": "https://tpc.googlesyndication.com/archive/simgad/481811102175008265",
+        "url": "https://adstransparency.google.com/advertiser/AR07510998417372348417/creative/CR06206396423265583105?region=SK"
+       },
+       {
+        "format": "obrázok",
+        "days": 25,
+        "first": "2026-12-07",
+        "last": "2027-01-01",
+        "img": "https://tpc.googlesyndication.com/archive/simgad/1335861062442044494",
+        "url": "https://adstransparency.google.com/advertiser/AR07510998417372348417/creative/CR11815375771969519617?region=SK"
+       },
+       {
+        "format": "obrázok",
+        "days": 27,
+        "first": "2026-12-01",
+        "last": "2027-01-01",
+        "img": "https://tpc.googlesyndication.com/archive/simgad/9339432623999694066",
+        "url": "https://adstransparency.google.com/advertiser/AR07510998417372348417/creative/CR08986668804259971073?region=SK"
+       },
+       {
+        "format": "obrázok",
+        "days": 20,
+        "first": "2026-11-25",
+        "last": "2027-01-01",
+        "img": "https://tpc.googlesyndication.com/archive/simgad/5408254113500649073",
+        "url": "https://adstransparency.google.com/advertiser/AR07510998417372348417/creative/CR07702422455465279489?region=SK"
+       },
+       {
+        "format": "text",
+        "days": 33,
+        "first": "2026-11-20",
+        "last": "2027-01-01",
+        "img": "",
+        "url": "https://adstransparency.google.com/advertiser/AR05789379726166458369/creative/CR06697631280521019393?region=SK"
+       },
+       {
+        "format": "text",
+        "days": 33,
+        "first": "2026-11-20",
+        "last": "2027-01-01",
+        "img": "",
+        "url": "https://adstransparency.google.com/advertiser/AR05789379726166458369/creative/CR17339637199997501441?region=SK"
+       }
+      ],
+      "link": "https://adstransparency.google.com/?region=SK&domain=notino.sk"
+     },
+     "hist": [],
+     "name": "Notino"
+    },
+    "triad": {
+     "at": "2027-01-01T19:22:52+00:00",
+     "web": {
+      "url": "https://triad.sk/",
+      "title": "TRIAD Advertising",
+      "desc": "A creative agency that doesn't settle for the average.",
+      "h1": "A creative agency that doesn't settle for the average.",
+      "h2": "Marketing 2026: Rok, keď AI dospela a remeslo získalo na hodnote | Visiting a foreign website on O2 data plan reminded the customers that passing the country borders was not always possib | Benefits that don't fit on a standard billboard | How we settled a 40-year-old debt to a generation by giving them something that was once an unattainable luxury. | When the Ministry destroys culture, turn the scandals into content | Our undead army brought a whopping 250% revenue growth | How we used a legendary host to protect Slovaks from AI scams. | The absolutely viral case of what it means to be Slovak",
+      "pages": 0,
+      "newPages": [],
+      "newCount": 0,
+      "changes": [],
+      "posts": [],
+      "feed": "",
+      "first": true
+     },
+     "google": {
+      "region": "SK",
+      "lo": 0,
+      "hi": 0,
+      "sample": 0,
+      "formats": {},
+      "advertisers": [],
+      "active7": 0,
+      "longest": [],
+      "newest": [],
+      "link": "https://adstransparency.google.com/?region=SK&domain=triad.sk"
+     },
+     "hist": [],
+     "name": "TRIAD"
+    }
+   }
+  }
+ }
+}
