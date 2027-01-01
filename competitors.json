@@ -1,6 +1,1 @@
-[
- {"cid": "test", "client": "Test", "region": "SK", "items": [
-  {"id": "notino", "name": "Notino", "web": "https://www.notino.sk"},
-  {"id": "triad", "name": "TRIAD", "web": "https://triad.sk"}
- ]}
-]
+[]
