@@ -117,7 +117,8 @@
    "https://seths.blog/2026/12/better-is-possible",
    "https://seths.blog/2026/12/the-krillion-pitfall",
    "https://seths.blog/2026/12/moving-up-the-hierarchy",
-   "https://seths.blog/2026/12/when-it-breaks"
+   "https://seths.blog/2026/12/when-it-breaks",
+   "https://seths.blog/2027/01/hopeful"
   ],
   "feed": "https://seths.blog/feed/"
  },
@@ -328,7 +329,9 @@
    "https://digiday.com/marketing/tiktok-shop-looks-back-on-2026-and-sees-creators-everywhere",
    "https://digiday.com/marketing/digiday-research-how-content-formats-shape-creator-campaign-performance",
    "https://digiday.com/media/the-creator-economys-winners-and-losers-of-2026",
-   "https://digiday.com/sponsored/how-wendys-and-asics-drove-full-funnel-outcomes-with-sponsored-snaps"
+   "https://digiday.com/sponsored/how-wendys-and-asics-drove-full-funnel-outcomes-with-sponsored-snaps",
+   "https://digiday.com/media/from-agent-ads-to-human-loyalty-publishers-make-their-2027-bold-calls",
+   "https://digiday.com/media-buying/why-indie-agencies-are-handing-over-their-operation-to-ai-agents"
   ],
   "feed": "https://digiday.com/feed/"
  },
@@ -371,7 +374,9 @@
    "https://www.mediaguru.cz/oktagon-100-startuje-na-prima-uvod-turnaje-odvysila-zdarma-prima-sport",
    "https://www.mediaguru.cz/hlavni-personalni-zmeny-roku-2026-v-mediich-marketingu-pr-i-agenturach",
    "https://www.mediaguru.cz/rada-ctk-vyzvala-reditele-kabeleho-aby-bez-souhlasu-nezasahoval-do-zaznamu-z-jednani",
-   "https://www.mediaguru.cz/vanocni-vysilani-ovladla-ct-kanal-ct1-mel-na-stedry-den-rekordni-podil"
+   "https://www.mediaguru.cz/vanocni-vysilani-ovladla-ct-kanal-ct1-mel-na-stedry-den-rekordni-podil",
+   "https://www.mediaguru.cz/tv-brno-1-rozsiruje-pozemni-vysilani-do-dalsich-deviti-krajskych-mest",
+   "https://www.mediaguru.cz/nejsledovanejsim-poradem-na-silvestra-byla-vsechnoparty-pote-silvestrovske-tn"
   ],
   "feed": "https://www.mediaguru.cz/rss/nejnovejsi"
  },
@@ -820,7 +825,7 @@
  },
  "aprildunford-com": {
   "urls": [],
-  "feed": ""
+  "feed": "https://aprildunford.substack.com/feed"
  },
  "ebiquity-com": {
   "urls": [],
@@ -933,7 +938,13 @@
   "feed": ""
  },
  "astroten-co-uk": {
-  "urls": [],
+  "urls": [
+   "https://www.astroten.co.uk/post/why-it-works-how-mcdonald-s-applies-behavioural-science-to-sell-fries",
+   "https://www.astroten.co.uk/post/why-it-works-how-stoptober-helps-millions-to-quit-smoking",
+   "https://www.astroten.co.uk/post/dyson-and-the-importance-of-being-transparent-about-your-efforts",
+   "https://www.astroten.co.uk/post/why-it-works-the-illusion-of-effort-is-a-powerful-behavioural-driver-for-b2b-marketing-1",
+   "https://www.astroten.co.uk/post/why-it-works-the-illusion-of-effort-is-a-powerful-behavioural-driver-for-b2b-marketing"
+  ],
   "feed": ""
  },
  "strategie-hnonline-sk": {
@@ -981,7 +992,33 @@
   "feed": ""
  },
  "wynter-com-post": {
-  "urls": [],
+  "urls": [
+   "https://wynter.com/target-customer-surveys-b2b",
+   "https://wynter.com/solutions/brand-tracking",
+   "https://wynter.com/preference-testing",
+   "https://wynter.com/products/message-testing",
+   "https://wynter.com/landing-page-testing",
+   "https://wynter.com/pricing-page-test",
+   "https://wynter.com/messaging-course",
+   "https://wynter.com/post/wynter-index-q3-2026-b2b-marketing",
+   "https://wynter.com/post/how-b2b-saas-cmos-buy-software-in-2026",
+   "https://wynter.com/post/b2b-message-layers-framework-wynter",
+   "https://wynter.com/post/how-to-validate-b2b-positioning",
+   "https://wynter.com/post/b2b-survey-cost",
+   "https://wynter.com/post/how-to-test-value-proposition",
+   "https://wynter.com/post/b2b-market-research-companies",
+   "https://wynter.com/post/respondent-user-interviews-alternatives",
+   "https://wynter.com/post/preference-testing",
+   "https://wynter.com/post/market-research-survey-questions",
+   "https://wynter.com/post/ideal-customer-profile",
+   "https://wynter.com/post/voice-of-the-customer",
+   "https://wynter.com/post/competitive-analysis-template",
+   "https://wynter.com/post/brand-perception-survey",
+   "https://wynter.com/post/primary-market-research",
+   "https://wynter.com/ai-info-page",
+   "https://wynter.com/research-playbook",
+   "https://wynter.com/policies/wynter-app-terms-and-conditions"
+  ],
   "feed": ""
  },
  "magicnumbers-co-uk": {
@@ -1184,7 +1221,11 @@
    "https://www.e15.cz/byznys/burzy-a-trhy/asijske-burzy-zazily-rok-jako-na-horske-draze-z-ai-euforie-spadly-do-nejhorsiho-kvartalu-za-26-let-1438466",
    "https://www.e15.cz/finexpert/banky-a-ucty/novy-podvod-cili-na-klienty-raiffeisenbank-utocnici-lovi-overovaci-kody-1438456",
    "https://www.e15.cz/ekonomika/odtud-mizi-lide-nejrychleji-podivejte-se-na-10-regionu-ktere-se-od-roku-2000-nejvic-vylidnily-1436548",
-   "https://www.e15.cz/finexpert/banky-a-ucty/zadne-uctenky-penize-rovnou-na-ucet-zdravotni-pojistovna-rozda-lidem-po-petistovce-1438454"
+   "https://www.e15.cz/finexpert/banky-a-ucty/zadne-uctenky-penize-rovnou-na-ucet-zdravotni-pojistovna-rozda-lidem-po-petistovce-1438454",
+   "https://www.e15.cz/nazory-a-analyzy/kuba-hormuz-i-tchaj-wan-rok-2026-pripomnel-ze-par-kilometru-na-mape-rozhoduje-o-miliardach-lidi-1438449",
+   "https://www.e15.cz/nazory-a-analyzy/kdyz-neco-nechapeme-posuneme-prstem-dal-proc-se-cechum-zhorsuje-cteni-a-jak-nam-obrazovky-berou-trpelivost-1438075",
+   "https://www.e15.cz/byznys/prumysl-a-energetika/jake-milniky-cekaji-dostavbu-dukovan-investor-odhalil-plany-objevuji-se-prvni-naznaky-zpozdeni-1438298",
+   "https://www.e15.cz/byznys/rok-2027-prepise-pravidla-investovani-v-cesku-stat-nekde-prida-jinde-pritvrdi-1438213"
   ],
   "feed": "https://www.e15.cz/rss"
  },
@@ -1220,7 +1261,9 @@
    "https://commonthreadco.com/blogs/coachs-corner/tiktok-shop-rosi-personal-care-brand",
    "https://commonthreadco.com/blogs/coachs-corner/tiktok-shop-rosi-apparel-brand",
    "https://commonthreadco.com/blogs/coachs-corner/chatgpt-just-updated-its-ad-policy-here-is-what-every-ecommerce-brand-running-chatgpt-ads-must-know-now",
-   "https://commonthreadco.com/blogs/coachs-corner/chatgpt-ads-now-prohibits-instagram-urls-what-ecommerce-brands-must-update-now"
+   "https://commonthreadco.com/blogs/coachs-corner/chatgpt-ads-now-prohibits-instagram-urls-what-ecommerce-brands-must-update-now",
+   "https://commonthreadco.com/blogs/coachs-corner/agentic-commerce-processed-0-05-of-bfcm-sales-in-2026-what-should-every-ecommerce-brand-do-differently-in-2027",
+   "https://commonthreadco.com/blogs/coachs-corner/google-just-confirmed-how-to-remove-ai-content-from-your-site-here-is-what-every-ecommerce-brand-with-a-blog-must-do-now"
   ],
   "feed": "https://commonthreadco.com/blogs/coachs-corner.atom"
  },
@@ -1250,7 +1293,10 @@
    "https://www.ecommercebridge.sk/budget-drainers-utiahnite-kohutik-produktom-ktore-zeru-reklamny-rozpocet",
    "https://www.ecommercebridge.sk/automatizacia-v-mensom-e-shope-kolko-stoji-co-usetri-a-kedy-s-nou-pockat",
    "https://www.ecommercebridge.sk/predat-tovar-bez-zisku-alebo-ho-nechat-na-sklade-aj-o-tom-rozhoduju-povianocne-vypredaje",
-   "https://www.ecommercebridge.sk/pravne-tipy-ako-na-zahranicnu-expanziu-e-shopu"
+   "https://www.ecommercebridge.sk/pravne-tipy-ako-na-zahranicnu-expanziu-e-shopu",
+   "https://www.ecommercebridge.sk/rybar-verzus-lovec-ako-sa-meni-b2b-marketing-a-obchod-v-roku-2027",
+   "https://www.ecommercebridge.sk/vykonnostna-reklama-zachytava-dopyt-kto-vsak-vytvara-ten-buduci",
+   "https://www.ecommercebridge.sk/5-dnovy-ai-plan-pre-e-shop-ktory-dnes-pouziva-chatgpt-len-na-texty"
   ],
   "feed": "https://www.ecommercebridge.sk/feed/"
  },
@@ -1482,7 +1528,8 @@
    "https://hanakobzova.cz/stitky-vymacknete-z-ppc-feedu-co-nejvice",
    "https://hanakobzova.cz/ppc-novinky-kveten-2026",
    "https://hanakobzova.cz/ppc-novinky-duben-2026",
-   "https://hanakobzova.cz/ppc-novinky-brezen-2026"
+   "https://hanakobzova.cz/ppc-novinky-brezen-2026",
+   "https://hanakobzova.cz/ppc-novinky-prosinec-2026"
   ],
   "feed": "https://hanakobzova.cz/feed/"
  },
@@ -1545,7 +1592,33 @@
    "https://ppc.land/product-experiment",
    "https://ppc.land/safety-by-design",
    "https://ppc.land/mechanical-license",
-   "https://ppc.land/subscription-streaming-rights"
+   "https://ppc.land/subscription-streaming-rights",
+   "https://ppc.land/lead-generator",
+   "https://ppc.land/global-rights",
+   "https://ppc.land/leniency-programme",
+   "https://ppc.land/world-sales",
+   "https://ppc.land/fmcg",
+   "https://ppc.land/open-banking",
+   "https://ppc.land/fuel-card",
+   "https://ppc.land/festival-sponsorship",
+   "https://ppc.land/financial-promotion",
+   "https://ppc.land/viewport",
+   "https://ppc.land/executive-producer",
+   "https://ppc.land/count-in-viewport",
+   "https://ppc.land/nutri-mark",
+   "https://ppc.land/price-discrimination",
+   "https://ppc.land/false-endorsement",
+   "https://ppc.land/day-and-date-release",
+   "https://ppc.land/disparate-impact",
+   "https://ppc.land/data-licensing",
+   "https://ppc.land/25-workers-say-ai-shaped-metas-layoffs-a-judge-says-they-havent-shown-it",
+   "https://ppc.land/100-000-head-start-on-trumps-posts-is-likely-unconstitutional-judge-says",
+   "https://ppc.land/amazon-wont-count-a-display-ad-on-its-store-until-half-is-on-screen",
+   "https://ppc.land/no-grade-no-sponsored-ad-amazons-new-junk-food-rule-for-the-uae",
+   "https://ppc.land/teachers-data-left-in-eight-hours-i-scream-media-acted-nine-months-later",
+   "https://ppc.land/some-clicks-on-amazon-ads-come-too-early-to-count-nobody-pays-for-them",
+   "https://ppc.land/game-nobody-notices-the-automation-until-a-number-goes-missing",
+   "https://ppc.land/amazon-sets-campaign-health-at-98-of-budget-spent-and-keeps-the-gauge"
   ],
   "feed": "https://ppc.land/rss/"
  },
@@ -2423,7 +2496,8 @@
    "https://ppcone.cz/cookie-lista",
    "https://ppcone.cz/blog/jak-neprijit-o-ucet-na-socialnich-sitich-aneb-phishing-na-vzestupu",
    "https://ppcone.cz/blog/agentura-nebo-freelancer-pro-spravu-ppc-kampani",
-   "https://ppcone.cz/blog/kolik-stoji-reklama-na-googlu"
+   "https://ppcone.cz/blog/kolik-stoji-reklama-na-googlu",
+   "https://ppcone.cz/blog/jak-pripravit-doporucene-uryvky-google"
   ],
   "feed": ""
  },
@@ -2518,7 +2592,20 @@
   "feed": "https://www.ifocus.sk/feed/"
  },
  "lighthousems-sk-case-study": {
-  "urls": [],
+  "urls": [
+   "https://www.lighthousems.sk/performance-marketing",
+   "https://www.lighthousems.sk/analytika-google-ads",
+   "https://www.lighthousems.sk/analyza-klucovych-slov",
+   "https://www.lighthousems.sk/expanzia-eshopu-do-zahranicia",
+   "https://www.lighthousems.sk/optimalizacia-pre-ai-vyhladavanie",
+   "https://www.lighthousems.sk/tvorba-woocommerce-webov",
+   "https://www.lighthousems.sk/sprava-socialnych-sieti",
+   "https://www.lighthousems.sk/aplikacie-na-mieru-ios-android",
+   "https://www.lighthousems.sk/workshopy-a-konzultacie",
+   "https://www.lighthousems.sk/case-study/varimespolu-svetevity-sk",
+   "https://www.lighthousems.sk/case-study/odpady-mg-service-sk",
+   "https://www.lighthousems.sk/zasady-ochrany-osobnych-udajov"
+  ],
   "feed": ""
  },
  "castle-co-uk-ppc": {
@@ -2533,7 +2620,14 @@
   "feed": ""
  },
  "socials-cz-pripadove-studie": {
-  "urls": [],
+  "urls": [
+   "https://socials.cz/blog/odkud-prameni-krize-e-shopu-analyza-hotovosti-ziskovosti-a-produktu",
+   "https://socials.cz/blog/jak-pripravit-ppc-kampane-na-vanoce",
+   "https://socials.cz/blog/jak-pripravit-ppc-kampane-na-vyprodej",
+   "https://socials.cz/blog/glamstore-z-kamenne-prodejny-do-stabilnich-vysledku-v-onlinu-s-30-rustem",
+   "https://socials.cz/blog/okurkova-sezona---prilezitost-pro-detailni-kontrolu-kampani",
+   "https://socials.cz/blog/13-lekci-z-13-epizod-socials-podcastu"
+  ],
   "feed": ""
  },
  "scandiweb-com-blog-category-digital-growth-ppc": {
@@ -2566,7 +2660,8 @@
    "https://www.tronos.sk/rocne-vyhodnotenie-marketingu-desat-otazok",
    "https://www.tronos.sk/video-na-socialne-siete-z-mobilu-od-napadu-po-strih",
    "https://www.tronos.sk/pristupnost-webu-co-skontrolovat-ako-prve",
-   "https://www.tronos.sk/vianocna-landing-page-ktora-predava"
+   "https://www.tronos.sk/vianocna-landing-page-ktora-predava",
+   "https://www.tronos.sk/zacni-zacatim-novorocne-prianie"
   ],
   "feed": "https://www.tronos.sk/feed/"
  },
